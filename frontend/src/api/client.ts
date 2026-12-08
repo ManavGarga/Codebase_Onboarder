@@ -220,7 +220,7 @@ export const apiClient = {
   logoutGitHub: async () => {
     try {
       await api.post('/auth/logout');
-    } catch {}
+    } catch { }
     apiClient.clearAuthSession();
     return { success: true };
   },

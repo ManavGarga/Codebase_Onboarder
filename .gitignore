@@ -48,7 +48,7 @@ Thumbs.db
 data/repos/
 **/data/repos/
 backend/data/
-storage/
+/storage/
 temp/
 qdrant_storage/
 **/qdrant_storage/
